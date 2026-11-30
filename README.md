@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [AutoEncoder - 07. 합성곱 디코더](https://jjuunnee94.github.io/posts/autoencoder-conv-decoder/)
+- [Image Classification 기호 및 공식 정리 1](https://jjuunnee94.github.io/posts/classification-symbol-formula-note-1/)
+- [AutoEncoder - 06. 합성곱 인코더](https://jjuunnee94.github.io/posts/autoencoder-conv-encoder/)
 - [AutoEncoder - 05. 노이즈 제거 오토인코더](https://jjuunnee94.github.io/posts/autoencoder-denoising/)
 - [Weekly paper #10](https://jjuunnee94.github.io/posts/weekly-paper-10/)
-- [컴퓨터 비전 기호 및 공식 정리 3](https://jjuunnee94.github.io/posts/cv-symbol-formula-note-3/)
-- [AutoEncoder - 04. 병목과 정보 손실](https://jjuunnee94.github.io/posts/autoencoder-bottleneck/)
-- [CNN의 역사 - 그 이후](https://jjuunnee94.github.io/posts/cnn-history-study-note-3/)
 <!-- BLOG-POST-LIST:END -->
