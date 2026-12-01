@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [AutoEncoder - 07. 합성곱 디코더](https://jjuunnee94.github.io/posts/autoencoder-conv-decoder/)
-- [Image Classification 기호 및 공식 정리 1](https://jjuunnee94.github.io/posts/classification-symbol-formula-note-1/)
-- [AutoEncoder - 06. 합성곱 인코더](https://jjuunnee94.github.io/posts/autoencoder-conv-encoder/)
-- [AutoEncoder - 05. 노이즈 제거 오토인코더](https://jjuunnee94.github.io/posts/autoencoder-denoising/)
-- [Weekly paper #10](https://jjuunnee94.github.io/posts/weekly-paper-10/)
+- [Semantic Segmentation - 08. 100에폭 테스트 평가와 후기](https://jjuunnee94.github.io/posts/semantic-segmentation-8/)
+- [Semantic Segmentation - 07. 100에폭 재학습](https://jjuunnee94.github.io/posts/semantic-segmentation-7/)
+- [Semantic Segmentation - 06. 50에폭 테스트 평가와 결과 분석](https://jjuunnee94.github.io/posts/semantic-segmentation-6/)
+- [Semantic Segmentation - 05. 1에폭 벤치마크와 50에폭 학습](https://jjuunnee94.github.io/posts/semantic-segmentation-5/)
+- [Semantic Segmentation - 04. 손실 함수와 평가 지표](https://jjuunnee94.github.io/posts/semantic-segmentation-4/)
 <!-- BLOG-POST-LIST:END -->
