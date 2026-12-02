@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Semantic Segmentation - 08. 100에폭 테스트 평가와 후기](https://jjuunnee94.github.io/posts/semantic-segmentation-8/)
-- [Semantic Segmentation - 07. 100에폭 재학습](https://jjuunnee94.github.io/posts/semantic-segmentation-7/)
-- [Semantic Segmentation - 06. 50에폭 테스트 평가와 결과 분석](https://jjuunnee94.github.io/posts/semantic-segmentation-6/)
-- [Semantic Segmentation - 05. 1에폭 벤치마크와 50에폭 학습](https://jjuunnee94.github.io/posts/semantic-segmentation-5/)
-- [Semantic Segmentation - 04. 손실 함수와 평가 지표](https://jjuunnee94.github.io/posts/semantic-segmentation-4/)
+- [CGAN 07. 재학습 후 클래스별 생성 결과](https://jjuunnee94.github.io/posts/generative-model-mission-7/)
+- [CGAN 06. 배치 크기 32와 손실 스케일 변경 후 재학습](https://jjuunnee94.github.io/posts/generative-model-mission-6/)
+- [CGAN 05. 결과 확인](https://jjuunnee94.github.io/posts/generative-model-mission-5/)
+- [CGAN 04. 손실 함수 설정과 학습](https://jjuunnee94.github.io/posts/generative-model-mission-4/)
+- [Object Detection 기호 및 공식 정리 1](https://jjuunnee94.github.io/posts/object-detection-symbol-formula-note-1/)
 <!-- BLOG-POST-LIST:END -->
