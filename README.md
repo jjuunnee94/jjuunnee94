@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [CGAN 07. 재학습 후 클래스별 생성 결과](https://jjuunnee94.github.io/posts/generative-model-mission-7/)
-- [CGAN 06. 배치 크기 32와 손실 스케일 변경 후 재학습](https://jjuunnee94.github.io/posts/generative-model-mission-6/)
-- [CGAN 05. 결과 확인](https://jjuunnee94.github.io/posts/generative-model-mission-5/)
-- [CGAN 04. 손실 함수 설정과 학습](https://jjuunnee94.github.io/posts/generative-model-mission-4/)
-- [Object Detection 기호 및 공식 정리 1](https://jjuunnee94.github.io/posts/object-detection-symbol-formula-note-1/)
+- [CGAN Headgear 10. 50에폭 학습](https://jjuunnee94.github.io/posts/generative-model-headgear-10/)
+- [CGAN Headgear 09. 모델 재생성](https://jjuunnee94.github.io/posts/generative-model-headgear-9/)
+- [CGAN Headgear 08. 1에폭 학습 테스트](https://jjuunnee94.github.io/posts/generative-model-headgear-8/)
+- [CGAN Headgear 07. 가중치 초기화, 손실 함수, 옵티마이저](https://jjuunnee94.github.io/posts/generative-model-headgear-7/)
+- [CGAN Headgear 06. Discriminator 설계](https://jjuunnee94.github.io/posts/generative-model-headgear-6/)
 <!-- BLOG-POST-LIST:END -->
