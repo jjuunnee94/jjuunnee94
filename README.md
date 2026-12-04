@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Object Detection 기호 및 공식 정리 2](https://jjuunnee94.github.io/posts/object-detection-symbol-formula-note-2/)
+- [Weekly paper #11](https://jjuunnee94.github.io/posts/weekly-paper-11/)
+- [컴퓨터 비전 - 01. 컴퓨터 비전과 디지털 이미지](https://jjuunnee94.github.io/posts/cv-image-array/)
 - [CGAN Headgear 10. 50에폭 학습](https://jjuunnee94.github.io/posts/generative-model-headgear-10/)
 - [CGAN Headgear 09. 모델 재생성](https://jjuunnee94.github.io/posts/generative-model-headgear-9/)
-- [CGAN Headgear 08. 1에폭 학습 테스트](https://jjuunnee94.github.io/posts/generative-model-headgear-8/)
-- [CGAN Headgear 07. 가중치 초기화, 손실 함수, 옵티마이저](https://jjuunnee94.github.io/posts/generative-model-headgear-7/)
-- [CGAN Headgear 06. Discriminator 설계](https://jjuunnee94.github.io/posts/generative-model-headgear-6/)
 <!-- BLOG-POST-LIST:END -->
