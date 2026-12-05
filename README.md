@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Object Detection 기호 및 공식 정리 2](https://jjuunnee94.github.io/posts/object-detection-symbol-formula-note-2/)
-- [Weekly paper #11](https://jjuunnee94.github.io/posts/weekly-paper-11/)
-- [컴퓨터 비전 - 01. 컴퓨터 비전과 디지털 이미지](https://jjuunnee94.github.io/posts/cv-image-array/)
-- [CGAN Headgear 10. 50에폭 학습](https://jjuunnee94.github.io/posts/generative-model-headgear-10/)
-- [CGAN Headgear 09. 모델 재생성](https://jjuunnee94.github.io/posts/generative-model-headgear-9/)
+- [Computer Vision - 08. 라벨 함께 바꾸기](https://jjuunnee94.github.io/posts/cv-label-transform/)
+- [Computer Vision - 07. 크기 바꾸기와 자르기](https://jjuunnee94.github.io/posts/cv-resize-crop/)
+- [Computer Vision - 06. 주파수 도메인과 에일리어싱](https://jjuunnee94.github.io/posts/cv-frequency-aliasing/)
+- [Computer Vision - 05. 경계 검출](https://jjuunnee94.github.io/posts/cv-edge-detection/)
+- [Computer Vision - 04. 필터링과 잡음 제거](https://jjuunnee94.github.io/posts/cv-filter-noise/)
 <!-- BLOG-POST-LIST:END -->
