@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Computer Vision - 08. 라벨 함께 바꾸기](https://jjuunnee94.github.io/posts/cv-label-transform/)
-- [Computer Vision - 07. 크기 바꾸기와 자르기](https://jjuunnee94.github.io/posts/cv-resize-crop/)
-- [Computer Vision - 06. 주파수 도메인과 에일리어싱](https://jjuunnee94.github.io/posts/cv-frequency-aliasing/)
-- [Computer Vision - 05. 경계 검출](https://jjuunnee94.github.io/posts/cv-edge-detection/)
-- [Computer Vision - 04. 필터링과 잡음 제거](https://jjuunnee94.github.io/posts/cv-filter-noise/)
+- [Object Detection Annotation 형식 정리](https://jjuunnee94.github.io/posts/object-detection-annotation-format/)
+- [Object Detection 기호 및 공식 정리 3](https://jjuunnee94.github.io/posts/object-detection-symbol-formula-note-3/)
+- [Image Classification - 06. Grad-CAM](https://jjuunnee94.github.io/posts/classification-grad-cam/)
+- [Image Classification - 05. CAM](https://jjuunnee94.github.io/posts/classification-cam/)
+- [Image Classification - 04. ResNet과 CNN 타임라인](https://jjuunnee94.github.io/posts/classification-resnet/)
 <!-- BLOG-POST-LIST:END -->
