@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Object Detection Annotation 형식 정리](https://jjuunnee94.github.io/posts/object-detection-annotation-format/)
-- [Object Detection 기호 및 공식 정리 3](https://jjuunnee94.github.io/posts/object-detection-symbol-formula-note-3/)
-- [Image Classification - 06. Grad-CAM](https://jjuunnee94.github.io/posts/classification-grad-cam/)
-- [Image Classification - 05. CAM](https://jjuunnee94.github.io/posts/classification-cam/)
-- [Image Classification - 04. ResNet과 CNN 타임라인](https://jjuunnee94.github.io/posts/classification-resnet/)
+- [Linux - 복사·이동·이름 바꾸기 - cp, mv](https://jjuunnee94.github.io/posts/linux-cp-mv/)
+- [Linux - 파일에 글 쓰기와 보기 - echo, &gt;, &gt;&gt;, cat](https://jjuunnee94.github.io/posts/linux-redirection-cat/)
+- [Linux - 폴더·빈 파일 만들기 - mkdir, touch](https://jjuunnee94.github.io/posts/linux-mkdir-touch/)
+- [Linux - 위치 확인과 이동 - pwd, ls, cd](https://jjuunnee94.github.io/posts/linux-pwd-ls-cd/)
+- [Linux - 터미널 열기와 프롬프트 읽기](https://jjuunnee94.github.io/posts/linux-terminal-open/)
 <!-- BLOG-POST-LIST:END -->
