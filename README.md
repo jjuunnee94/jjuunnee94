@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Linux - 복사·이동·이름 바꾸기 - cp, mv](https://jjuunnee94.github.io/posts/linux-cp-mv/)
-- [Linux - 파일에 글 쓰기와 보기 - echo, &gt;, &gt;&gt;, cat](https://jjuunnee94.github.io/posts/linux-redirection-cat/)
-- [Linux - 폴더·빈 파일 만들기 - mkdir, touch](https://jjuunnee94.github.io/posts/linux-mkdir-touch/)
-- [Linux - 위치 확인과 이동 - pwd, ls, cd](https://jjuunnee94.github.io/posts/linux-pwd-ls-cd/)
-- [Linux - 터미널 열기와 프롬프트 읽기](https://jjuunnee94.github.io/posts/linux-terminal-open/)
+- [패키지 - 버전 바꾸기와 업데이트 - conda update, pip install -U](https://jjuunnee94.github.io/posts/pip-conda-update/)
+- [pip - 패키지 설치와 확인 - pip install, pip list, pip show](https://jjuunnee94.github.io/posts/pip-install/)
+- [conda - 패키지 설치와 확인 - conda install, conda list](https://jjuunnee94.github.io/posts/conda-install/)
+- [conda - 환경 지우기와 복제하기 - conda remove --all, --clone](https://jjuunnee94.github.io/posts/conda-remove-clone/)
+- [conda - 환경 켜고 끄기와 격리 확인 - activate, deactivate](https://jjuunnee94.github.io/posts/conda-activate-isolation/)
 <!-- BLOG-POST-LIST:END -->
