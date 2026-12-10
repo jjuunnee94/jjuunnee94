@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [패키지 - 버전 바꾸기와 업데이트 - conda update, pip install -U](https://jjuunnee94.github.io/posts/pip-conda-update/)
-- [pip - 패키지 설치와 확인 - pip install, pip list, pip show](https://jjuunnee94.github.io/posts/pip-install/)
-- [conda - 패키지 설치와 확인 - conda install, conda list](https://jjuunnee94.github.io/posts/conda-install/)
-- [conda - 환경 지우기와 복제하기 - conda remove --all, --clone](https://jjuunnee94.github.io/posts/conda-remove-clone/)
-- [conda - 환경 켜고 끄기와 격리 확인 - activate, deactivate](https://jjuunnee94.github.io/posts/conda-activate-isolation/)
+- [Git - 브랜치 합치기 - git merge, Fast-forward, git branch -d](https://jjuunnee94.github.io/posts/git-merge-branch-delete/)
+- [Git - 브랜치 만들고 옮기기 - git branch, git switch](https://jjuunnee94.github.io/posts/git-branch-switch/)
+- [Git - 좋은 커밋 메시지 - Feat, Fix, Docs, Refactor, Test](https://jjuunnee94.github.io/posts/git-commit-message/)
+- [Git - 골라 담기 - 파일 두 개를 커밋 두 개로](https://jjuunnee94.github.io/posts/git-staging-pick/)
+- [Git - 수정한 파일 커밋하기 - modified, git diff, git log --oneline](https://jjuunnee94.github.io/posts/git-diff-second-commit/)
 <!-- BLOG-POST-LIST:END -->
