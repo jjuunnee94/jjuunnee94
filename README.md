@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Git - 브랜치 합치기 - git merge, Fast-forward, git branch -d](https://jjuunnee94.github.io/posts/git-merge-branch-delete/)
-- [Git - 브랜치 만들고 옮기기 - git branch, git switch](https://jjuunnee94.github.io/posts/git-branch-switch/)
-- [Git - 좋은 커밋 메시지 - Feat, Fix, Docs, Refactor, Test](https://jjuunnee94.github.io/posts/git-commit-message/)
-- [Git - 골라 담기 - 파일 두 개를 커밋 두 개로](https://jjuunnee94.github.io/posts/git-staging-pick/)
-- [Git - 수정한 파일 커밋하기 - modified, git diff, git log --oneline](https://jjuunnee94.github.io/posts/git-diff-second-commit/)
+- [Git - 쌓인 커밋 취소하기 - git revert](https://jjuunnee94.github.io/posts/git-revert/)
+- [Git - 방금 한 커밋 고치기 - git commit --amend](https://jjuunnee94.github.io/posts/git-commit-amend/)
+- [Git - 커밋 전 되돌리기 - git restore, git restore --staged](https://jjuunnee94.github.io/posts/git-restore-uncommitted/)
+- [GitHub - 통째로 받기 - git clone과 fork, PR의 흐름](https://jjuunnee94.github.io/posts/github-clone-fork-pr/)
+- [GitHub - push가 거부될 때 - rejected와 원격에서 난 충돌 풀기](https://jjuunnee94.github.io/posts/github-push-rejected/)
 <!-- BLOG-POST-LIST:END -->
