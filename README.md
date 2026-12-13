@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Git - 쌓인 커밋 취소하기 - git revert](https://jjuunnee94.github.io/posts/git-revert/)
-- [Git - 방금 한 커밋 고치기 - git commit --amend](https://jjuunnee94.github.io/posts/git-commit-amend/)
-- [Git - 커밋 전 되돌리기 - git restore, git restore --staged](https://jjuunnee94.github.io/posts/git-restore-uncommitted/)
-- [GitHub - 통째로 받기 - git clone과 fork, PR의 흐름](https://jjuunnee94.github.io/posts/github-clone-fork-pr/)
-- [GitHub - push가 거부될 때 - rejected와 원격에서 난 충돌 풀기](https://jjuunnee94.github.io/posts/github-push-rejected/)
+- [Git - 작업 흐름 한 장 정리 - 내 저장소, 브랜치, 팀 저장소, 되돌리기](https://jjuunnee94.github.io/posts/git-workflow-summary/)
+- [Git - 자주 만나는 오류와 힌트 메시지 읽기](https://jjuunnee94.github.io/posts/git-error-messages/)
+- [Git - .gitignore - 커밋하지 않을 파일 정하기](https://jjuunnee94.github.io/posts/git-gitignore/)
+- [Git - git log 읽는 법 - 해시, HEAD, origin/main, --graph](https://jjuunnee94.github.io/posts/git-log-reading/)
+- [Git - git status 읽는 법 - 상태별 문구 한눈에 보기](https://jjuunnee94.github.io/posts/git-status-reading/)
 <!-- BLOG-POST-LIST:END -->
