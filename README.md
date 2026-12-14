@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
-- [Git - 작업 흐름 한 장 정리 - 내 저장소, 브랜치, 팀 저장소, 되돌리기](https://jjuunnee94.github.io/posts/git-workflow-summary/)
-- [Git - 자주 만나는 오류와 힌트 메시지 읽기](https://jjuunnee94.github.io/posts/git-error-messages/)
-- [Git - .gitignore - 커밋하지 않을 파일 정하기](https://jjuunnee94.github.io/posts/git-gitignore/)
-- [Git - git log 읽는 법 - 해시, HEAD, origin/main, --graph](https://jjuunnee94.github.io/posts/git-log-reading/)
-- [Git - git status 읽는 법 - 상태별 문구 한눈에 보기](https://jjuunnee94.github.io/posts/git-status-reading/)
+- [Segmentation - 12. RoIAlign과 Mask R-CNN 손실](https://jjuunnee94.github.io/posts/segmentation-roialign-loss/)
+- [Segmentation - 11. Instance Segmentation과 Mask R-CNN](https://jjuunnee94.github.io/posts/segmentation-mask-rcnn/)
+- [Segmentation - 10. 손실과 평가 지표](https://jjuunnee94.github.io/posts/segmentation-loss-metric/)
+- [Segmentation - 09. U-Net 학습 기법](https://jjuunnee94.github.io/posts/segmentation-unet-training/)
+- [Segmentation - 08. U-Net 구조](https://jjuunnee94.github.io/posts/segmentation-unet-architecture/)
 <!-- BLOG-POST-LIST:END -->
