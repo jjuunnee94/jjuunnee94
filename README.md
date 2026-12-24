@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Generative Model 기호 및 공식 정리 1](https://jjuunnee94.github.io/posts/generative-symbol-formula-note-1/)
+- [Generative Model - 01. 생성 모델링과 간단한 생성 모델](https://jjuunnee94.github.io/posts/generative-modeling-basics/)
 - [Segmentation - 12. RoIAlign과 Mask R-CNN 손실](https://jjuunnee94.github.io/posts/segmentation-roialign-loss/)
 - [Segmentation - 11. Instance Segmentation과 Mask R-CNN](https://jjuunnee94.github.io/posts/segmentation-mask-rcnn/)
 - [Segmentation - 10. 손실과 평가 지표](https://jjuunnee94.github.io/posts/segmentation-loss-metric/)
-- [Segmentation - 09. U-Net 학습 기법](https://jjuunnee94.github.io/posts/segmentation-unet-training/)
-- [Segmentation - 08. U-Net 구조](https://jjuunnee94.github.io/posts/segmentation-unet-architecture/)
 <!-- BLOG-POST-LIST:END -->
