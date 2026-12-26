@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Generative Model - 04. VAE 손실: 재구성 손실과 KL 발산](https://jjuunnee94.github.io/posts/generative-vae-loss-kl/)
+- [Generative Model - 03. 오토인코더 요약과 VAE 구조](https://jjuunnee94.github.io/posts/generative-ae-vae-structure/)
 - [Generative Model - 02. 표현 학습과 잠재 공간](https://jjuunnee94.github.io/posts/generative-representation-latent/)
 - [Generative Model 기호 및 공식 정리 1](https://jjuunnee94.github.io/posts/generative-symbol-formula-note-1/)
 - [Generative Model - 01. 생성 모델링과 간단한 생성 모델](https://jjuunnee94.github.io/posts/generative-modeling-basics/)
-- [Segmentation - 12. RoIAlign과 Mask R-CNN 손실](https://jjuunnee94.github.io/posts/segmentation-roialign-loss/)
-- [Segmentation - 11. Instance Segmentation과 Mask R-CNN](https://jjuunnee94.github.io/posts/segmentation-mask-rcnn/)
 <!-- BLOG-POST-LIST:END -->
