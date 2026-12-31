@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Generative Model - 08. 생성 모델 평가: FID, 조건 정확도, 다양성](https://jjuunnee94.github.io/posts/generative-evaluation-fid-diversity/)
 - [Generative Model - 07. cGAN: 라벨 임베딩과 Projection 판별자](https://jjuunnee94.github.io/posts/generative-cgan-label-projection/)
 - [Generative Model - 06. GAN 학습 문제와 DCGAN](https://jjuunnee94.github.io/posts/generative-gan-problems-dcgan/)
 - [Generative Model 기호 및 공식 정리 2](https://jjuunnee94.github.io/posts/generative-symbol-formula-note-2/)
 - [Generative Model - 05. GAN 구조와 목적함수](https://jjuunnee94.github.io/posts/generative-gan-objective/)
-- [Generative Model - 04. VAE 손실: 재구성 손실과 KL 발산](https://jjuunnee94.github.io/posts/generative-vae-loss-kl/)
 <!-- BLOG-POST-LIST:END -->
