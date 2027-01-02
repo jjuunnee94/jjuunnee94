@@ -29,9 +29,9 @@
 
 ## 📝 Recent Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [Generative Model - 10. Pix2Pix의 U-Net 생성자와 PatchGAN](https://jjuunnee94.github.io/posts/generative-unet-patchgan/)
 - [Generative Model 기호 및 공식 정리 3](https://jjuunnee94.github.io/posts/generative-symbol-formula-note-3/)
 - [Generative Model - 09. Pix2Pix 개요와 목적함수](https://jjuunnee94.github.io/posts/generative-pix2pix-objective/)
 - [Generative Model - 08. 생성 모델 평가: FID, 조건 정확도, 다양성](https://jjuunnee94.github.io/posts/generative-evaluation-fid-diversity/)
 - [Generative Model - 07. cGAN: 라벨 임베딩과 Projection 판별자](https://jjuunnee94.github.io/posts/generative-cgan-label-projection/)
-- [Generative Model - 06. GAN 학습 문제와 DCGAN](https://jjuunnee94.github.io/posts/generative-gan-problems-dcgan/)
 <!-- BLOG-POST-LIST:END -->
